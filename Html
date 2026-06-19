@@ -1,0 +1,1357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dalila Shop — Complete Brand Strategy</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap');
+
+  :root {
+    --green: #1E5C45;
+    --green-light: #2C7A5A;
+    --green-pale: #EAF4EF;
+    --gold: #C9A44A;
+    --black: #0D0D0D;
+    --cream: #F9F6F1;
+    --grey: #6B7280;
+    --border: #D6E8DF;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    background: #e8e8e8;
+    color: var(--black);
+    font-size: 13px;
+    line-height: 1.7;
+  }
+
+  .page {
+    width: 794px;
+    margin: 30px auto;
+    background: #fff;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.13);
+  }
+
+  .cover {
+    background: var(--green);
+    min-height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 60px 56px 50px;
+    position: relative;
+    overflow: hidden;
+  }
+  .cover::before {
+    content: '';
+    position: absolute;
+    top: -80px; right: -80px;
+    width: 320px; height: 320px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.05);
+  }
+  .cover::after {
+    content: '';
+    position: absolute;
+    bottom: -60px; left: -60px;
+    width: 240px; height: 240px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.04);
+  }
+  .cover-top { position: relative; z-index: 1; }
+  .cover-logo {
+    font-family: 'Playfair Display', serif;
+    color: rgba(255,255,255,0.5);
+    font-size: 11px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 60px;
+  }
+  .cover-tag {
+    display: inline-block;
+    background: var(--gold);
+    color: #fff;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    padding: 5px 14px;
+    border-radius: 2px;
+    margin-bottom: 20px;
+  }
+  .cover h1 {
+    font-family: 'Playfair Display', serif;
+    color: #fff;
+    font-size: 38px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 12px;
+  }
+  .cover-sub {
+    color: rgba(255,255,255,0.65);
+    font-size: 13px;
+    font-weight: 300;
+    letter-spacing: 0.5px;
+  }
+  .cover-bottom {
+    position: relative; z-index: 1;
+    border-top: 1px solid rgba(255,255,255,0.15);
+    padding-top: 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+  }
+  .cover-meta { color: rgba(255,255,255,0.6); font-size: 11px; line-height: 2; }
+  .cover-meta strong { color: #fff; font-weight: 500; }
+  .cover-version {
+    background: rgba(255,255,255,0.1);
+    color: rgba(255,255,255,0.7);
+    font-size: 10px;
+    padding: 4px 10px;
+    border-radius: 20px;
+    letter-spacing: 1px;
+  }
+
+  .body { padding: 0 56px 56px; }
+
+  .toc { padding: 40px 0 32px; border-bottom: 2px solid var(--border); margin-bottom: 40px; }
+  .toc-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 11px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--green);
+    margin-bottom: 20px;
+  }
+  .toc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 32px; }
+  .toc-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12px;
+    color: var(--grey);
+    padding: 4px 0;
+    border-bottom: 1px dotted #ddd;
+  }
+  .toc-item span:first-child { font-weight: 500; color: var(--black); }
+  .toc-num { color: var(--green); font-weight: 600; font-size: 11px; }
+
+  .section { margin-bottom: 44px; }
+  .section-label {
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 6px;
+  }
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    color: var(--green);
+    margin-bottom: 18px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--green-pale);
+  }
+  h3 {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--green);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin: 20px 0 10px;
+  }
+  h4 {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--black);
+    margin: 14px 0 6px;
+  }
+  p { margin-bottom: 10px; color: #333; }
+  ul { padding-left: 18px; margin-bottom: 10px; }
+  ul li { margin-bottom: 4px; color: #333; }
+  strong { color: var(--black); font-weight: 600; }
+
+  .callout {
+    background: var(--green-pale);
+    border-left: 3px solid var(--green);
+    padding: 14px 18px;
+    border-radius: 0 6px 6px 0;
+    margin: 16px 0;
+    font-size: 12px;
+  }
+  .callout strong { color: var(--green); }
+
+  .note {
+    background: #FEF9EE;
+    border-left: 3px solid var(--gold);
+    padding: 12px 16px;
+    border-radius: 0 6px 6px 0;
+    margin: 14px 0;
+    font-size: 11.5px;
+    color: #7a6020;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 14px 0 20px;
+    font-size: 11.5px;
+  }
+  thead tr { background: var(--green); }
+  thead th {
+    color: #fff;
+    text-align: left;
+    padding: 9px 12px;
+    font-weight: 600;
+    font-size: 11px;
+    letter-spacing: 0.5px;
+  }
+  tbody tr:nth-child(even) { background: var(--green-pale); }
+  tbody tr:nth-child(odd) { background: #fff; }
+  tbody td { padding: 8px 12px; color: #333; vertical-align: top; border-bottom: 1px solid var(--border); }
+
+  .phase-card {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    margin-bottom: 20px;
+    overflow: hidden;
+  }
+  .phase-header {
+    background: var(--green);
+    color: #fff;
+    padding: 12px 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .phase-header h4 { color: #fff; margin: 0; font-size: 13px; }
+  .phase-badge {
+    background: rgba(255,255,255,0.2);
+    font-size: 10px;
+    padding: 3px 10px;
+    border-radius: 20px;
+    color: rgba(255,255,255,0.85);
+  }
+  .phase-body { padding: 16px 18px; }
+
+  .pillars { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 16px 0; }
+  .pillar {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 16px;
+  }
+  .pillar-head {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+  }
+  .pillar-icon {
+    width: 32px; height: 32px;
+    background: var(--green);
+    color: #fff;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 15px;
+    flex-shrink: 0;
+  }
+  .pillar-name { font-weight: 700; font-size: 12px; color: var(--green); }
+  .pillar-pct { font-size: 10px; color: var(--gold); font-weight: 600; }
+  .pillar ul { padding-left: 14px; }
+  .pillar ul li { font-size: 11.5px; margin-bottom: 3px; }
+
+  .gaps { display: flex; flex-direction: column; gap: 12px; }
+  .gap-card {
+    display: flex;
+    gap: 14px;
+    padding: 14px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+  }
+  .gap-num {
+    min-width: 32px; height: 32px;
+    background: var(--green);
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 13px;
+    flex-shrink: 0;
+  }
+  .gap-content h4 { margin: 0 0 4px; font-size: 12px; color: var(--green); }
+  .gap-content p { font-size: 11.5px; margin: 0 0 4px; }
+  .gap-tag {
+    display: inline-block;
+    background: var(--green-pale);
+    color: var(--green);
+    font-size: 10px;
+    font-weight: 600;
+    padding: 2px 8px;
+    border-radius: 4px;
+    margin-right: 4px;
+    margin-top: 4px;
+  }
+
+  .metrics { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin: 16px 0; }
+  .metric {
+    text-align: center;
+    padding: 16px 10px;
+    background: var(--green-pale);
+    border-radius: 8px;
+    border: 1px solid var(--border);
+  }
+  .metric-num { font-family: 'Playfair Display', serif; font-size: 20px; font-weight: 700; color: var(--green); }
+  .metric-label { font-size: 10px; color: var(--grey); margin-top: 3px; line-height: 1.3; }
+
+  .campaigns { display: flex; flex-direction: column; gap: 12px; }
+  .campaign {
+    display: flex;
+    gap: 14px;
+    padding: 14px 16px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    align-items: flex-start;
+  }
+  .campaign-tag {
+    background: var(--green);
+    color: #fff;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 4px;
+    white-space: nowrap;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+  .campaign h4 { margin: 0 0 4px; font-size: 12px; }
+  .campaign p { font-size: 11.5px; margin: 0; color: var(--grey); }
+
+  .caption-ex {
+    background: #f8f8f8;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 16px 18px;
+    margin: 12px 0;
+    font-size: 11.5px;
+    font-style: italic;
+    color: #444;
+    position: relative;
+  }
+  .caption-ex::before {
+    content: attr(data-label);
+    position: absolute;
+    top: -9px;
+    left: 14px;
+    background: var(--gold);
+    color: #fff;
+    font-size: 9px;
+    font-weight: 700;
+    padding: 2px 10px;
+    border-radius: 4px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    font-style: normal;
+  }
+
+  .trust-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .trust-item {
+    padding: 14px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+  }
+  .trust-item h4 { color: var(--green); margin-bottom: 6px; }
+  .trust-item p { font-size: 11.5px; margin: 0; }
+
+  .checklist { list-style: none; padding: 0; }
+  .checklist li {
+    padding: 5px 0 5px 22px;
+    position: relative;
+    font-size: 12px;
+    border-bottom: 1px solid #f0f0f0;
+  }
+  .checklist li::before {
+    content: '☐';
+    position: absolute;
+    left: 0;
+    color: var(--green);
+    font-size: 13px;
+  }
+
+  /* PLATFORM BIOS */
+  .bio-grid { display: flex; flex-direction: column; gap: 14px; margin-top: 14px; }
+  .bio-card {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  .bio-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 16px;
+    background: var(--green-pale);
+    border-bottom: 1px solid var(--border);
+  }
+  .bio-platform {
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--green);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+  .bio-handle {
+    font-size: 11px;
+    color: var(--grey);
+    font-weight: 500;
+  }
+  .bio-body { padding: 12px 16px; }
+  .bio-text {
+    font-size: 12px;
+    color: #333;
+    line-height: 1.7;
+    margin-bottom: 8px;
+  }
+  .bio-note {
+    font-size: 10.5px;
+    color: var(--grey);
+    font-style: italic;
+  }
+  .handle-box {
+    background: var(--green);
+    color: #fff;
+    border-radius: 8px;
+    padding: 16px 20px;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .handle-box-left h4 { color: #fff; font-size: 14px; margin-bottom: 4px; }
+  .handle-box-left p { color: rgba(255,255,255,0.7); font-size: 11px; margin: 0; }
+  .handle-pill {
+    background: rgba(255,255,255,0.15);
+    color: #fff;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 6px 16px;
+    border-radius: 20px;
+    letter-spacing: 0.5px;
+  }
+
+  .doc-footer {
+    background: var(--green);
+    color: rgba(255,255,255,0.6);
+    padding: 16px 56px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 10px;
+  }
+  .doc-footer strong { color: #fff; }
+
+  .divider { border: none; border-top: 1px solid var(--border); margin: 28px 0; }
+
+  .week-header {
+    background: var(--green-pale);
+    border: 1px solid var(--border);
+    border-radius: 6px 6px 0 0;
+    padding: 8px 14px;
+    font-weight: 700;
+    font-size: 11px;
+    color: var(--green);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+  .week-body {
+    border: 1px solid var(--border);
+    border-top: none;
+    border-radius: 0 0 6px 6px;
+    margin-bottom: 16px;
+  }
+  .cal-item {
+    padding: 8px 14px;
+    border-bottom: 1px solid #f0f0f0;
+    font-size: 11.5px;
+  }
+  .cal-item:last-child { border-bottom: none; }
+  .cal-day { font-weight: 700; color: var(--green); font-size: 10px; text-transform: uppercase; letter-spacing: 0.5px; }
+
+  .print-btn {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    background: var(--green);
+    color: #fff;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.2);
+    font-family: 'Inter', sans-serif;
+  }
+  .print-btn:hover { background: var(--green-light); }
+
+  @media print {
+    body { background: #fff; }
+    .page { box-shadow: none; margin: 0; width: 100%; }
+    .print-btn { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<button class="print-btn" onclick="window.print()">⬇ Save as PDF</button>
+
+<div class="page">
+
+  <!-- COVER -->
+  <div class="cover">
+    <div class="cover-top">
+      <div class="cover-logo">Design by B &nbsp;·&nbsp; hello@designbyb.co.ke</div>
+      <div class="cover-tag">Brand Strategy Document</div>
+      <h1>Dalila Shop<br>Complete Brand Strategy</h1>
+      <p class="cover-sub">A Community-First Marketplace for Kenyan Sellers & Buyers</p>
+    </div>
+    <div class="cover-bottom">
+      <div class="cover-meta">
+        <div><strong>Client:</strong> Lucy — Dalila Shop</div>
+        <div><strong>Prepared by:</strong> Design by B</div>
+        <div><strong>Date:</strong> 20th June 2026</div>
+      </div>
+      <div class="cover-version">Version 2.0 — Final</div>
+    </div>
+  </div>
+
+  <div class="body">
+
+    <!-- TOC -->
+    <div class="toc">
+      <div class="toc-title">Table of Contents</div>
+      <div class="toc-grid">
+        <div class="toc-item"><span>Executive Summary</span><span class="toc-num">01</span></div>
+        <div class="toc-item"><span>Trust-Building Mechanisms</span><span class="toc-num">05</span></div>
+        <div class="toc-item"><span>Market Gap Analysis</span><span class="toc-num">02</span></div>
+        <div class="toc-item"><span>Community-Building Tactics</span><span class="toc-num">06</span></div>
+        <div class="toc-item"><span>90-Day Launch Roadmap</span><span class="toc-num">03</span></div>
+        <div class="toc-item"><span>Tone of Voice</span><span class="toc-num">07</span></div>
+        <div class="toc-item"><span>Content Strategy & Pillars</span><span class="toc-num">04</span></div>
+        <div class="toc-item"><span>Metrics & Success Tracking</span><span class="toc-num">08</span></div>
+        <div class="toc-item"><span>Monthly Content Themes</span><span class="toc-num">04</span></div>
+        <div class="toc-item"><span>Risk Mitigation</span><span class="toc-num">09</span></div>
+        <div class="toc-item"><span>Weekly Posting Schedules</span><span class="toc-num">04</span></div>
+        <div class="toc-item"><span>Platform Bios & Handles</span><span class="toc-num">10</span></div>
+        <div class="toc-item"><span>Partnership Opportunities</span><span class="toc-num">09</span></div>
+        <div class="toc-item"><span>30-Day Pre-Launch Calendar</span><span class="toc-num">11</span></div>
+      </div>
+    </div>
+
+    <!-- 01 EXECUTIVE SUMMARY -->
+    <div class="section">
+      <div class="section-label">01</div>
+      <div class="section-title">Executive Summary</div>
+      <p>Dalila Shop positions itself as Kenya's first truly <strong>community-driven marketplace</strong> connecting Instagram-based sellers with local buyers. Unlike global platforms (Vinted) or pan-African marketplaces (Krifted), Dalila Shop focuses exclusively on the Kenyan market, understanding local payment methods, trust barriers, and the unique challenges of buying and selling on Instagram.</p>
+      <div class="callout">
+        <strong>Core Mission:</strong> Make buying and selling on Instagram in Kenya seamless, trustworthy, and accessible to everyone — from the mama selling baby clothes in Ruaka to the campus girl decluttering her closet in Nairobi.
+      </div>
+    </div>
+
+    <hr class="divider">
+
+    <!-- 02 MARKET GAP ANALYSIS -->
+    <div class="section">
+      <div class="section-label">02</div>
+      <div class="section-title">Market Gap Analysis</div>
+
+      <h3>Current Players in Kenya</h3>
+      <table>
+        <thead><tr><th>#</th><th>Platform</th><th>Key Weakness</th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td>Jiji Kenya</td><td>Impersonal, scam-heavy, no community vibe</td></tr>
+          <tr><td>2</td><td>Facebook Marketplace</td><td>Chaotic, no quality control, trust issues</td></tr>
+          <tr><td>3</td><td>Instagram Sellers</td><td>Scattered, no central platform, inconsistent</td></tr>
+          <tr><td>4</td><td>WhatsApp Business Groups</td><td>Disorganized, hard to discover, payment issues</td></tr>
+          <tr><td>5</td><td>Mitumba Markets</td><td>Physical only, no digital infrastructure</td></tr>
+        </tbody>
+      </table>
+
+      <div class="note">
+        ℹ️ Platforms like <strong>Yaga</strong> exist in the preloved space but are not direct competitors to Dalila. Dalila's true competition is the <em>behaviour</em> of unstructured Instagram selling — and the fear and friction it creates for buyers and sellers.
+      </div>
+
+      <h3>The 5 Gaps Dalila Fills</h3>
+      <div class="gaps">
+        <div class="gap-card">
+          <div class="gap-num">1</div>
+          <div class="gap-content">
+            <h4>Trust Infrastructure</h4>
+            <p><strong>Problem:</strong> IG sellers get ghosted after M-Pesa deposits; buyers receive wrong items or nothing at all.</p>
+            <p><strong>Solution:</strong> Verification system, seller ratings, dispute resolution, payment protection.</p>
+            <span class="gap-tag">Evidence</span> 73% of Kenyan online shoppers cite "fear of being conned" as the primary barrier (2025 KNBS)
+          </div>
+        </div>
+        <div class="gap-card">
+          <div class="gap-num">2</div>
+          <div class="gap-content">
+            <h4>Discovery & Visibility</h4>
+            <p><strong>Problem:</strong> Quality sellers buried in the algorithm; buyers scroll endlessly across 5+ accounts.</p>
+            <p><strong>Solution:</strong> Curated marketplace, searchable categories, featured sellers, daily deals.</p>
+          </div>
+        </div>
+        <div class="gap-card">
+          <div class="gap-num">3</div>
+          <div class="gap-content">
+            <h4>Payment & Logistics Simplification</h4>
+            <p><strong>Problem:</strong> Every seller has different payment methods, shipping partners, and no standardization.</p>
+            <p><strong>Solution:</strong> Unified checkout, M-Pesa integration. <strong>Solving logistics is a key Dalila USP</strong> — tracking information and follow-up messages ensure every sale is fulfilled end to end.</p>
+            <span class="gap-tag">Evidence</span> 68% of failed transactions due to payment confusion (2026 Tala Consumer Survey)
+          </div>
+        </div>
+        <div class="gap-card">
+          <div class="gap-num">4</div>
+          <div class="gap-content">
+            <h4>Seller Support & Education</h4>
+            <p><strong>Problem:</strong> Small sellers don't know how to price, photograph, describe, or ship items.</p>
+            <p><strong>Solution:</strong> Free seller resources, photography tips, pricing guides, community workshops, and tools for <strong>verifying authentic buyers</strong>. A unified platform also allows sellers to compare prices and remain competitive.</p>
+          </div>
+        </div>
+        <div class="gap-card">
+          <div class="gap-num">5</div>
+          <div class="gap-content">
+            <h4>Authentic Community</h4>
+            <p><strong>Problem:</strong> Existing platforms treat users as transactions, not people with stories.</p>
+            <p><strong>Solution:</strong> Story-driven content, equal spotlight on sellers AND buyers, "kwa ground" approach.</p>
+            <span class="gap-tag">Evidence</span> Kenyans trust "people like me" 4× more than celebrity endorsements (Ipsos 2026)
+          </div>
+        </div>
+      </div>
+
+      <h3>Dalila's Competitive Advantage</h3>
+      <ul>
+        <li>Only platform built specifically for Kenya's Instagram selling ecosystem</li>
+        <li>Community-first approach vs. transactional platforms</li>
+        <li>Democratized access — welcomes professional shops and one-time declutterers equally</li>
+        <li>Local payment and shipping integration from day one</li>
+        <li>Story-driven content that builds genuine emotional connection</li>
+        <li>End-to-end delivery tracking and fulfilment follow-up as a core feature</li>
+      </ul>
+    </div>
+
+    <hr class="divider">
+
+    <!-- 03 LAUNCH ROADMAP -->
+    <div class="section">
+      <div class="section-label">03</div>
+      <div class="section-title">90-Day Launch Roadmap</div>
+      <div class="callout"><strong>Philosophy:</strong> "Community Before Commerce" — Trust and community are built before transactions are requested.</div>
+
+      <div class="phase-card">
+        <div class="phase-header">
+          <h4>Phase 1 — Foundation</h4>
+          <span class="phase-badge">Weeks 1–4</span>
+        </div>
+        <div class="phase-body">
+          <h4>Week 1–2: Story Gathering</h4>
+          <p>Post 6 "kwa ground" interviews — 3 sellers ("Why I started selling on IG") and 3 buyers ("My worst/best IG shopping experience"). No selling, no pitching — listening and validating problems. CTA: "Share your story in comments."</p>
+          <ul>
+            <li>Reel: "Meet Mercy — She sells baby clothes from her 2-bedroom in Kahawa West..."</li>
+            <li>Carousel: "5 things buyers wish sellers knew (straight from your DMs)"</li>
+          </ul>
+          <h4>Week 3–4: Problem Agitation</h4>
+          <ul>
+            <li>"How to find authentic sellers and buyers"</li>
+            <li>"Why your M-Pesa got 'eaten' and what to do about it"</li>
+            <li>"The real reason sellers ghost after payment"</li>
+          </ul>
+          <p>Position Dalila as the solution (softly). Build email waitlist.</p>
+          <div class="callout"><strong>Target:</strong> 500 followers · 50 waitlist signups</div>
+        </div>
+      </div>
+
+      <div class="phase-card">
+        <div class="phase-header">
+          <h4>Phase 2 — Community Building</h4>
+          <span class="phase-badge">Weeks 5–8</span>
+        </div>
+        <div class="phase-body">
+          <h4>Week 5–6: Value Delivery (No Selling Yet)</h4>
+          <p><strong>For sellers:</strong> "How to photograph your items with just your phone" · "Pricing guide: Thrifted jeans edition" · "How to leave a review or find verified sellers"</p>
+          <p><strong>For buyers:</strong> "Red flags when shopping on IG" · <strong>Connections over Transactions campaign</strong> — building relationships, not just closing deals.</p>
+          <h4>Week 7–8: Beta Program Announcement</h4>
+          <p>"We're launching Dalila Shop — and we need 20 sellers and 50 buyers to test it first."</p>
+          <div class="callout">
+            <strong>Beta Incentive Structure:</strong><br>
+            · First 25 buyers → No platform fees<br>
+            · Next 15 buyers → 50% off platform fees<br>
+            · Remaining beta buyers → 25% off platform fees
+          </div>
+          <p><strong>Beta seller mix:</strong> thrift, skincare, declutter, handmade, <strong>books, tech (where available)</strong></p>
+          <div class="callout"><strong>Target:</strong> 1,500 followers · 150 beta applications · 70% engagement rate</div>
+        </div>
+      </div>
+
+      <div class="phase-card">
+        <div class="phase-header">
+          <h4>Phase 3 — Soft Launch</h4>
+          <span class="phase-badge">Weeks 9–12</span>
+        </div>
+        <div class="phase-body">
+          <h4>Week 9–10: Beta Onboarding</h4>
+          <ul>
+            <li>Welcome 20 beta sellers (curated mix: thrift, skincare, declutter, handmade, books, tech)</li>
+            <li>Welcome 50 beta buyers</li>
+            <li>Create private WhatsApp/Telegram community for feedback</li>
+            <li>First transactions with heavy Dalila team support</li>
+          </ul>
+          <h4>Week 11–12: Social Proof Generation</h4>
+          <ul>
+            <li>"Jane from Kiambu sold out her closet in 3 days"</li>
+            <li>"First buyer got her package in 24 hours — here's her unboxing"</li>
+            <li>Behind-the-scenes: "How we verify sellers"</li>
+            <li>UGC campaign launch: <strong>#DalilaDelivers</strong></li>
+          </ul>
+          <div class="callout"><strong>Target:</strong> 3,000 followers · 100 transactions · 25 video testimonials</div>
+        </div>
+      </div>
+
+      <div class="phase-card">
+        <div class="phase-header">
+          <h4>Phase 4 — Public Launch</h4>
+          <span class="phase-badge">Week 13+</span>
+        </div>
+        <div class="phase-body">
+          <ul>
+            <li>Launch Event: Instagram Live with beta sellers sharing experiences</li>
+            <li>Opening Day: "50 verified sellers. Hundreds of items. One trusted platform."</li>
+            <li>PR Push: Local blogs, podcasts, campus radio — community voices only</li>
+            <li>Referral Program: Sellers earn a visibility boost for bringing new sellers <strong>and for encouraging their buyers to complete transactions on the platform</strong></li>
+          </ul>
+          <div class="callout"><strong>Target:</strong> 4,000 followers on Instagram by Day 90 · 30 daily transactions</div>
+        </div>
+      </div>
+    </div>
+
+    <hr class="divider">
+
+    <!-- 04 CONTENT STRATEGY -->
+    <div class="section">
+      <div class="section-label">04</div>
+      <div class="section-title">Content Strategy</div>
+
+      <h3>Content Pillars — The 4 E's</h3>
+      <div class="pillars">
+        <div class="pillar">
+          <div class="pillar-head">
+            <div class="pillar-icon">📚</div>
+            <div><div class="pillar-name">Educate</div><div class="pillar-pct">30% of content</div></div>
+          </div>
+          <ul>
+            <li>Seller tips: Photography, pricing, descriptions, shipping, <strong>verifying authentic buyers</strong></li>
+            <li>Buyer tips: Spotting quality, protecting payments, finding verified sellers</li>
+            <li>Platform tutorials: How Dalila works</li>
+            <li>Industry insights: Thrift trends, sustainable fashion, <strong>circular economy</strong></li>
+          </ul>
+          <p style="font-size:11px;color:var(--grey);margin-top:8px;">Formats: Carousels, IG Guides, Story highlights</p>
+        </div>
+        <div class="pillar">
+          <div class="pillar-head">
+            <div class="pillar-icon">⭐</div>
+            <div><div class="pillar-name">Elevate / Empower</div><div class="pillar-pct">25% of content</div></div>
+          </div>
+          <ul>
+            <li>Seller spotlights: "Meet the Maker/Seller"</li>
+            <li><strong>Buyer spotlights highlighted equally</strong> — when buyers feel seen, sellers treat them with kindness and respect</li>
+            <li>Success stories: "From clutter to cash"</li>
+            <li>Before/after transformations</li>
+          </ul>
+          <p style="font-size:11px;color:var(--grey);margin-top:8px;">Formats: Reels, static posts, Stories</p>
+        </div>
+        <div class="pillar">
+          <div class="pillar-head">
+            <div class="pillar-icon">💬</div>
+            <div><div class="pillar-name">Engage</div><div class="pillar-pct">25% of content</div></div>
+          </div>
+          <ul>
+            <li>Polls: "Would you buy this for KES 500?"</li>
+            <li>Challenges: <strong>"How do you take pictures of your items to attract buyers"</strong></li>
+            <li>UGC reposts + Behind-the-scenes at Dalila HQ</li>
+            <li>Community conversations in comments and DMs</li>
+          </ul>
+          <p style="font-size:11px;color:var(--grey);margin-top:8px;">Formats: Stories, Reels, comment-driven posts</p>
+        </div>
+        <div class="pillar">
+          <div class="pillar-head">
+            <div class="pillar-icon">🎭</div>
+            <div><div class="pillar-name">Entertain</div><div class="pillar-pct">20% of content</div></div>
+          </div>
+          <ul>
+            <li>Memes about IG shopping struggles</li>
+            <li><strong>Kanairo Stories</strong></li>
+            <li>Trend participation (with Dalila twist)</li>
+            <li>Day-in-the-life content</li>
+            <li>Funny seller/buyer scenarios</li>
+          </ul>
+          <p style="font-size:11px;color:var(--grey);margin-top:8px;">Formats: Reels, memes, trending audio</p>
+        </div>
+      </div>
+
+      <h3>Instagram Weekly Posting Schedule</h3>
+      <table>
+        <thead><tr><th>Day</th><th>Post Type</th><th>Pillar</th><th>Topic Example</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Monday</strong></td><td>Carousel (5–8 slides)</td><td>Educate</td><td>"5 things to check before buying thrifted shoes on IG"</td></tr>
+          <tr><td><strong>Tuesday</strong></td><td>Reel (15–30s)</td><td>Engage</td><td>Poll reel: "Red flag or nah? Seller with no reviews"</td></tr>
+          <tr><td><strong>Wednesday</strong></td><td>Static Post</td><td>Elevate</td><td>Seller Spotlight: Meet Wanjiku from Kitengela</td></tr>
+          <tr><td><strong>Thursday</strong></td><td>Reel (30–60s)</td><td>Educate</td><td>"How to price your preloved items without feeling guilty"</td></tr>
+          <tr><td><strong>Friday</strong></td><td>Carousel OR Static</td><td>Entertain</td><td>"Texts we've all sent to IG sellers" (relatable meme format)</td></tr>
+          <tr><td><strong>Saturday</strong></td><td>Reel (optional)</td><td>Elevate</td><td>Customer unboxing / testimonial</td></tr>
+          <tr><td><strong>Sunday</strong></td><td>Community Post</td><td>Engage</td><td>"What are you selling this week? Drop your IG below 👇"</td></tr>
+        </tbody>
+      </table>
+
+      <h3>Instagram Stories Daily Schedule</h3>
+      <table>
+        <thead><tr><th>Time</th><th>Story Type</th><th>Content</th></tr></thead>
+        <tbody>
+          <tr><td><strong>9–10 AM</strong></td><td>Tip / Quote</td><td>Good morning + daily tip or quote</td></tr>
+          <tr><td><strong>12–1 PM</strong></td><td>Behind the Scenes</td><td>Behind-the-scenes OR seller feature</td></tr>
+          <tr><td><strong>3–4 PM</strong></td><td>Interactive</td><td>Poll, quiz, or question sticker</td></tr>
+          <tr><td><strong>7–8 PM</strong></td><td>UGC / Feature</td><td>UGC repost OR <strong>"Gem of the Day"</strong></td></tr>
+        </tbody>
+      </table>
+
+      <h3>TikTok Weekly Posting Schedule</h3>
+      <table>
+        <thead><tr><th>Day</th><th>Content Type</th><th>Hook Example</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Monday</strong></td><td>Educational</td><td>"POV: You're about to get scammed on IG and don't even know it"</td></tr>
+          <tr><td><strong>Wednesday</strong></td><td>Storytelling</td><td>"She made KES 15K selling her old clothes — here's how"</td></tr>
+          <tr><td><strong>Friday</strong></td><td>Trending / Entertainment</td><td>"Kenyan sellers be like..." (trending sound)</td></tr>
+          <tr><td><strong>Sunday</strong></td><td>Community / Engagement</td><td>"Drop your IG seller horror story below"</td></tr>
+        </tbody>
+      </table>
+
+      <h3>Monthly Content Themes</h3>
+      <table>
+        <thead><tr><th>Month</th><th>Theme</th><th>Key Topics</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><strong>Month 1</strong></td>
+            <td><strong>Building Trust & Transparency</strong></td>
+            <td>Why buying/selling online feels risky · How Dalila solves this · Real scam stories + prevention · Building trust in the community</td>
+          </tr>
+          <tr>
+            <td><strong>Month 2</strong></td>
+            <td>Know Your Seller</td>
+            <td>Deep dives into seller stories · Different seller types · Creating empathy between buyers and sellers</td>
+          </tr>
+          <tr>
+            <td><strong>Month 3</strong></td>
+            <td>The Art of the Deal</td>
+            <td>Pricing strategies · Negotiation tips for both sides · Understanding value vs. price · Spotting a good deal</td>
+          </tr>
+          <tr>
+            <td><strong>Month 4</strong></td>
+            <td>Sustainability & Community</td>
+            <td>Why secondhand matters in Kenya · Environmental impact · <strong>Ways to make extra money from clutter during hard economic times</strong> · Supporting local sellers · Community over fast fashion</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <hr class="divider">
+
+    <!-- 05 TRUST-BUILDING -->
+    <div class="section">
+      <div class="section-label">05</div>
+      <div class="section-title">Trust-Building Mechanisms</div>
+      <p>On-platform features to highlight consistently in content:</p>
+      <div class="trust-grid">
+        <div class="trust-item">
+          <h4>1. Seller Verification Badge</h4>
+          <p>"Here's what it takes to get verified on Dalila." Show the process transparently.</p>
+        </div>
+        <div class="trust-item">
+          <h4>2. Rating & Review System</h4>
+          <p>"Why we show both good and bad reviews." Educate on how to leave helpful reviews.</p>
+        </div>
+        <div class="trust-item">
+          <h4>3. Payment Protection</h4>
+          <p>"Your money is safe — here's how." Explainer on escrow/protection system.</p>
+        </div>
+        <div class="trust-item">
+          <h4>4. Dispute Resolution</h4>
+          <p>"What happens if something goes wrong." Behind-the-scenes of how Dalila handles disputes.</p>
+        </div>
+        <div class="trust-item">
+          <h4>5. Seller & Buyer Stories</h4>
+          <p>"Meet the person behind the product." AND "Meet the buyer who bought it." Both sides humanised equally.</p>
+        </div>
+        <div class="trust-item" style="border-color:var(--green);background:var(--green-pale);">
+          <h4 style="color:var(--green);">6. Delivery Process ✦ Key USP</h4>
+          <p>"How to track your item from seller to your door" · "How to select the right delivery option" · "How to complete a sale — a guide for both sides"</p>
+        </div>
+      </div>
+    </div>
+
+    <hr class="divider">
+
+    <!-- 06 COMMUNITY BUILDING -->
+    <div class="section">
+      <div class="section-label">06</div>
+      <div class="section-title">Community-Building Tactics</div>
+      <p style="margin-bottom:16px;"><em>No influencers. Grassroots only.</em></p>
+
+      <h3>1. Dalila Ambassador Program</h3>
+      <p>Recruit 10 community members per month to be <strong>Dalila Ambassadors</strong>. They receive free promotion, first access to new features, and community shoutouts. They provide content ideas, user feedback, and word-of-mouth marketing.</p>
+
+      <h3>2. Buyer Advocate Program</h3>
+      <p>Identify 20 engaged buyers per cohort. They receive early access to new listings, exclusive deals, and community recognition. They provide testimonials, referrals, and content participation.</p>
+
+      <h3>3. Location-Based Meetups (Post-Launch)</h3>
+      <p>Quarterly "Dalila Swap Meets" across Nairobi estates. Bring the online community offline. Content goldmine: real faces, real stories.</p>
+
+      <h3>4. WhatsApp / Telegram Community</h3>
+      <p>Exclusive group for active users. Daily deals, first access to new seller listings, and a direct line to the Dalila team.</p>
+
+      <h3>5. UGC Campaigns</h3>
+      <div class="campaigns">
+        <div class="campaign">
+          <div class="campaign-tag">#DalilaDelivers</div>
+          <div>
+            <h4>Campaign 1</h4>
+            <p>Buyers and sellers document their full journey — from listing to delivery. Best stories featured on the main page. Builds emotional connection and proof of trust.</p>
+          </div>
+        </div>
+        <div class="campaign">
+          <div class="campaign-tag">#IfThisItemCouldTalk</div>
+          <div>
+            <h4>Campaign 2 (or #MadeToLast)</h4>
+            <p>Buyers showcase their purchases and share the item's backstory. Tag the seller. Humanises the product and builds social proof.</p>
+          </div>
+        </div>
+        <div class="campaign">
+          <div class="campaign-tag">Community Spotlight</div>
+          <div>
+            <h4>Campaign 3</h4>
+            <p>Weekly spotlight open to sellers AND buyers equally. Inclusive to all members of the Dalila community. Community votes for the next week's feature.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <hr class="divider">
+
+    <!-- 07 TONE OF VOICE -->
+    <div class="section">
+      <div class="section-label">07</div>
+      <div class="section-title">Tone of Voice & Messaging</div>
+
+      <table>
+        <thead><tr><th>Attribute</th><th>What It Means</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Warm</strong></td><td>Like talking to your cousin who's got your back</td></tr>
+          <tr><td><strong>Honest</strong></td><td>We say the hard truths about IG selling</td></tr>
+          <tr><td><strong>Witty</strong></td><td>Kenyan humor, pop culture references</td></tr>
+          <tr><td><strong>Empowering</strong></td><td>You CAN do this, and we will show you how</td></tr>
+          <tr><td><strong>Inclusive</strong></td><td>Whether you're selling one dress or running a full shop</td></tr>
+        </tbody>
+      </table>
+
+      <h3>Language Rules</h3>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:10px;">
+        <div>
+          <h4 style="color:var(--green);">✅ DO</h4>
+          <ul>
+            <li>Code-switch English + Swahili naturally</li>
+            <li>Use Kenyan slang: "sasa", "ama?", "poa", "rada rada"</li>
+            <li>Reference local life: Nairobi traffic, M-Pesa, matatu</li>
+            <li>Be conversational: "You and I both know..."</li>
+            <li>Show vulnerability: "We're still figuring this out together"</li>
+          </ul>
+        </div>
+        <div>
+          <h4 style="color:#c0392b;">❌ DON'T</h4>
+          <ul>
+            <li>Sound corporate or formal</li>
+            <li>Use American/UK slang that doesn't fit Kenya</li>
+            <li>Overpromise or hype</li>
+            <li>Exclude people with jargon</li>
+            <li>Be preachy or condescending</li>
+          </ul>
+        </div>
+      </div>
+
+      <h3>Sample Captions</h3>
+      <div class="caption-ex" data-label="Educate">
+        "Ngl, pricing your preloved items ni hard. You paid 3K for that dress, wore it twice, and now you're supposed to sell it for 500 bob? Feels like a loss, I know.<br><br>
+        But here's the thing — your buyer doesn't care what you paid. They care what it's worth NOW.<br><br>
+        Original price ÷ 2 (gently used) · ÷ 3 (well-loved) · ÷ 4 (heavily used)<br><br>
+        Trust the process. Your stuff WILL sell. 💚 #DalilaShop #ThriftKenya"
+      </div>
+      <div class="caption-ex" data-label="Engage">
+        "Okay real talk — what's worse?<br>A) Seller who ghosts after M-Pesa ✅<br>B) Buyer who negotiates from 1500 to 200 😭<br><br>
+        Drop your vote below. (And your IG seller horror stories, tunasoma everything)<br>
+        We're building Dalila to fix BOTH these problems, btw. 😉"
+      </div>
+      <div class="caption-ex" data-label="Elevate">
+        "Meet Joy. She started selling her baby's outgrown clothes on IG in 2024. Posted them on her story, got 3 buyers, made 2K.<br><br>
+        Last month? She made 45K through Dalila. Same clothes. Same phone. Different platform.<br><br>
+        Joy isn't special (sorry Joy 😂) — she just found a place where buyers could actually FIND her. That's what we do.<br><br>
+        Ready to list? Link in bio. 🔗 #SellerSpotlight #DalilaShop"
+      </div>
+    </div>
+
+    <hr class="divider">
+
+    <!-- 08 METRICS -->
+    <div class="section">
+      <div class="section-label">08</div>
+      <div class="section-title">Metrics & Success Tracking</div>
+
+      <h3>Phase 1–3 Key Targets</h3>
+      <div class="metrics">
+        <div class="metric"><div class="metric-num">4K</div><div class="metric-label">Instagram followers by Day 90</div></div>
+        <div class="metric"><div class="metric-num">3K</div><div class="metric-label">TikTok followers</div></div>
+        <div class="metric"><div class="metric-num">80K</div><div class="metric-label">Monthly reach</div></div>
+        <div class="metric"><div class="metric-num">>8%</div><div class="metric-label">Avg. engagement rate</div></div>
+        <div class="metric"><div class="metric-num">500</div><div class="metric-label">Waitlist signups</div></div>
+        <div class="metric"><div class="metric-num">150</div><div class="metric-label">Beta applications</div></div>
+        <div class="metric"><div class="metric-num">500</div><div class="metric-label">Completed transactions</div></div>
+        <div class="metric"><div class="metric-num">30/day</div><div class="metric-label">Daily transactions by Day 90</div></div>
+      </div>
+
+      <h3>Content Performance Tracking</h3>
+      <p><strong>Weekly Content Audit:</strong> Posts with highest engagement · Reels surpassing 10K views · Common DM topics and pain points · Sellers with most inquiries · Solutions the community is actively seeking.</p>
+      <p><strong>Monthly Strategy Adjustment:</strong> Double down on what works · Cut what doesn't · Test new formats · Survey community for feedback.</p>
+    </div>
+
+    <hr class="divider">
+
+    <!-- 09 RISK + PARTNERSHIPS -->
+    <div class="section">
+      <div class="section-label">09</div>
+      <div class="section-title">Risk Mitigation & Partnerships</div>
+
+      <h3>Anticipated Challenges</h3>
+      <table>
+        <thead><tr><th>Challenge</th><th>Mitigation Strategy</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Scammers / Bad Actors</strong></td><td>Strict verification · Community reporting · Immediate suspension · Transparent communication</td></tr>
+          <tr><td><strong>Payment Disputes</strong></td><td>Clear refund/return policy · Hold funds until delivery confirmed · Neutral dispute resolution · Document everything</td></tr>
+          <tr><td><strong>Quality Control</strong></td><td>Accurate description guidelines · Photo guidelines · Buyer reviews spotlight bad sellers · Three-strike removal</td></tr>
+          <tr><td><strong>Scaling Too Fast</strong></td><td>Capped onboarding (max 50 new sellers/month) · Waitlist creates demand · Quality over quantity</td></tr>
+          <tr><td><strong>Competing with Free IG</strong></td><td>Emphasise trust, discovery, tracking, and support · Free tier for basic listings · Premium tier for serious sellers</td></tr>
+        </tbody>
+      </table>
+
+      <h3>Strategic Partnerships</h3>
+      <table>
+        <thead><tr><th>Partner Type</th><th>Who</th><th>Content Angle</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Campus Groups</strong></td><td>University entrepreneurship clubs</td><td>Student sellers featured monthly · Campus Story takeovers</td></tr>
+          <tr><td><strong>Local Thrift Markets</strong></td><td>Gikomba, Toi Market traders</td><td>"From Gikosh to your DM" — bridge physical + digital</td></tr>
+          <tr><td><strong>Sustainable Fashion NGOs</strong></td><td>Local circular economy orgs</td><td>Co-create educational content · Grant opportunities</td></tr>
+          <tr><td><strong>M-Pesa / Payments</strong></td><td>Safaricom ecosystem</td><td>Trust-building + co-marketing</td></tr>
+          <tr><td><strong>Shipping & Logistics</strong></td><td>Fargo, Sendy, G4S</td><td>Branded packaging · Trackable deliveries · Negotiated rates</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <hr class="divider">
+
+    <!-- 10 PLATFORM BIOS -->
+    <div class="section">
+      <div class="section-label">10</div>
+      <div class="section-title">Platform Bios & Handles</div>
+
+      <div class="handle-box">
+        <div class="handle-box-left">
+          <h4>Recommended Universal Handle</h4>
+          <p>Consistent across all platforms — clean, searchable, and ownable</p>
+        </div>
+        <div class="handle-pill">@dalilashop.ke</div>
+      </div>
+
+      <p style="margin-bottom:16px;font-size:12px;color:var(--grey);">If <strong>@dalilashop.ke</strong> is unavailable on any platform, use <strong>@dalilashop</strong> as the fallback. Avoid numbers or extra underscores — keep the handle clean and memorable.</p>
+
+      <div class="bio-grid">
+
+        <div class="bio-card">
+          <div class="bio-header">
+            <span style="font-size:18px;">📸</span>
+            <div>
+              <div class="bio-platform">Instagram</div>
+              <div class="bio-handle">@dalilashop.ke</div>
+            </div>
+          </div>
+          <div class="bio-body">
+            <div class="bio-text">
+              Kenya's trusted community marketplace 🤝🇰🇪<br>
+              Preloved. Handmade. Verified.<br>
+              📦 Buy & sell with zero stress<br>
+              💚 Real sellers. Real buyers. No ghosting.<br>
+              👇 List your items or shop now
+            </div>
+            <div class="bio-note">150 characters max · Include M-Pesa / link-in-bio tool in the link field</div>
+          </div>
+        </div>
+
+        <div class="bio-card">
+          <div class="bio-header">
+            <span style="font-size:18px;">🎵</span>
+            <div>
+              <div class="bio-platform">TikTok</div>
+              <div class="bio-handle">@dalilashop.ke</div>
+            </div>
+          </div>
+          <div class="bio-body">
+            <div class="bio-text">
+              Kenya's community marketplace 🛍️🇰🇪<br>
+              Where buyers & sellers actually trust each other.<br>
+              Verified sellers · Safe payments · #DalilaDelivers
+            </div>
+            <div class="bio-note">80 characters max on TikTok · Keep it punchy and use the hashtag</div>
+          </div>
+        </div>
+
+        <div class="bio-card">
+          <div class="bio-header">
+            <span style="font-size:18px;">👥</span>
+            <div>
+              <div class="bio-platform">Facebook Page</div>
+              <div class="bio-handle">Dalila Shop Kenya</div>
+            </div>
+          </div>
+          <div class="bio-body">
+            <div class="bio-text">
+              Dalila Shop is Kenya's first community-driven marketplace connecting verified sellers with buyers — safely, simply, and with trust at the centre. Buy and sell preloved items, handmade goods, books, tech, and more. Built for Kenyans, by Kenyans. 💚
+            </div>
+            <div class="bio-note">Use this as the "About" section · Pin a welcome post with how the platform works</div>
+          </div>
+        </div>
+
+        <div class="bio-card">
+          <div class="bio-header">
+            <span style="font-size:18px;">🐦</span>
+            <div>
+              <div class="bio-platform">X (Twitter)</div>
+              <div class="bio-handle">@dalilashop</div>
+            </div>
+          </div>
+          <div class="bio-body">
+            <div class="bio-text">
+              Kenya's trusted marketplace for preloved finds 🛍️🇰🇪 | Verified sellers | Safe payments | Real community | #DalilaDelivers
+            </div>
+            <div class="bio-note">160 characters max · Dots not allowed in X handles — use @dalilashop</div>
+          </div>
+        </div>
+
+        <div class="bio-card">
+          <div class="bio-header">
+            <span style="font-size:18px;">💬</span>
+            <div>
+              <div class="bio-platform">WhatsApp Business</div>
+              <div class="bio-handle">Dalila Shop</div>
+            </div>
+          </div>
+          <div class="bio-body">
+            <div class="bio-text">
+              Welcome to Dalila Shop 💚<br>
+              Kenya's trusted community marketplace.<br>
+              Browse verified sellers, list your items, and buy with confidence.<br>
+              Tap the link below to get started or send us a message.
+            </div>
+            <div class="bio-note">Set as the automated welcome message · Pin catalogue link in the business profile</div>
+          </div>
+        </div>
+
+        <div class="bio-card">
+          <div class="bio-header">
+            <span style="font-size:18px;">▶️</span>
+            <div>
+              <div class="bio-platform">YouTube</div>
+              <div class="bio-handle">@dalilashop.ke</div>
+            </div>
+          </div>
+          <div class="bio-body">
+            <div class="bio-text">
+              Dalila Shop is Kenya's community-first marketplace — built on trust, powered by real people. This channel is where we share seller stories, buying guides, platform tips, and everything Kenyans need to buy and sell online with confidence. 💚 New videos every week.
+            </div>
+            <div class="bio-note">Use as the channel description · Link Instagram and website in the About section</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <hr class="divider">
+
+    <!-- 11 CONTENT CALENDAR -->
+    <div class="section">
+      <div class="section-label">11</div>
+      <div class="section-title">30-Day Pre-Launch Content Calendar</div>
+
+      <div class="week-header">Week 1 — Problem Validation</div>
+      <div class="week-body">
+        <div class="cal-item"><div class="cal-day">Monday, May 26</div>IG Carousel: "5 reasons buying on IG in Kenya feels like gambling" (EDUCATE) · IG Stories: Poll — "Have you ever been scammed buying online?"</div>
+        <div class="cal-item"><div class="cal-day">Tuesday, May 27</div>TikTok Reel: "POV: You send M-Pesa and the seller blocks you" (ENTERTAIN)</div>
+        <div class="cal-item"><div class="cal-day">Wednesday, May 28</div>IG Reel: "Meet Akinyi: Why she stopped selling on Instagram" (ELEVATE) · IG Stories: Q&A — "What's your biggest fear buying online?"</div>
+        <div class="cal-item"><div class="cal-day">Thursday, May 29</div>IG Static Post: "73% of Kenyans don't trust online sellers. We're here to change that." (ENGAGE)</div>
+        <div class="cal-item"><div class="cal-day">Friday, May 30</div>TikTok Reel: "Texts Kenyan IG sellers send vs what they mean" (ENTERTAIN) · IG Stories: Behind-the-scenes — "Why we started Dalila"</div>
+        <div class="cal-item"><div class="cal-day">Sunday, June 1</div>IG Static Post: "Sellers: What's your biggest struggle? Tell us below 👇" (ENGAGE)</div>
+      </div>
+
+      <div class="week-header">Week 2 — Solution Teasing</div>
+      <div class="week-body">
+        <div class="cal-item"><div class="cal-day">Monday, June 2</div>IG Carousel: "What if buying on IG felt as safe as shopping at Naivas?" (EDUCATE) · IG Stories: Countdown sticker — "Something is coming..."</div>
+        <div class="cal-item"><div class="cal-day">Tuesday, June 3</div>TikTok Reel: "How we're fixing the IG selling problem in Kenya" (EDUCATE)</div>
+        <div class="cal-item"><div class="cal-day">Wednesday, June 4</div>IG Reel: Seller testimonial — "Why I'm joining Dalila" (ELEVATE) · IG Stories: Poll — "Would you use a platform that verifies sellers?"</div>
+        <div class="cal-item"><div class="cal-day">Thursday, June 5</div>IG Static Post: "Imagine: No more ghosting. No more guessing. Just good business." (ENGAGE)</div>
+        <div class="cal-item"><div class="cal-day">Friday, June 6</div>IG Carousel: "How Dalila Works — Sneak Peek" (EDUCATE) · IG Stories: Open DMs — "Send us anything about Dalila"</div>
+        <div class="cal-item"><div class="cal-day">Sunday, June 8</div>IG Static Post: "Join the waitlist. Be part of the solution." + Link (ENGAGE)</div>
+      </div>
+
+      <div class="week-header">Week 3 — Community Building</div>
+      <div class="week-body">
+        <div class="cal-item"><div class="cal-day">Monday, June 9</div>IG Carousel: "Seller Spotlight: Meet Mercy" (ELEVATE) · IG Stories: Repost Mercy's story</div>
+        <div class="cal-item"><div class="cal-day">Tuesday, June 10</div>TikTok Reel: "Day in the life of a Kenyan IG seller" (ELEVATE)</div>
+        <div class="cal-item"><div class="cal-day">Wednesday, June 11</div>IG Reel: "Free guide: How to photograph your items like a pro" (EDUCATE) · IG Stories: Swipe-up to download guide</div>
+        <div class="cal-item"><div class="cal-day">Thursday, June 12</div>IG Static Post: "500 people on the waitlist — and counting 💚" (ENGAGE)</div>
+        <div class="cal-item"><div class="cal-day">Friday, June 13</div>TikTok Reel: "Kenyan buyers be like..." (trending audio) · IG Stories: UGC repost — waitlist member excitement</div>
+        <div class="cal-item"><div class="cal-day">Sunday, June 15</div>IG Static Post: "This week we heard from 200+ sellers. Here's what you told us..." (ENGAGE)</div>
+      </div>
+
+      <div class="week-header">Week 4 — Beta Announcement</div>
+      <div class="week-body">
+        <div class="cal-item"><div class="cal-day">Monday, June 16</div>IG Carousel: "We're ready." — Beta announcement (ENGAGE) · IG Stories: Application link + requirements</div>
+        <div class="cal-item"><div class="cal-day">Tuesday, June 17</div>TikTok Reel: "We need 20 sellers and 50 buyers to test Dalila first" (ENGAGE)</div>
+        <div class="cal-item"><div class="cal-day">Wednesday, June 18</div>IG Reel: "What it takes to be a Dalila beta seller" (EDUCATE) · IG Stories: Countdown — "Applications close in 5 days"</div>
+        <div class="cal-item"><div class="cal-day">Thursday, June 19</div>IG Static Post: "Beta perks: Free promotion, direct support, shape the platform" (ELEVATE)</div>
+        <div class="cal-item"><div class="cal-day">Friday, June 20</div>IG Carousel: "Beta Program — Everything You Need to Know" (EDUCATE) · IG Stories: Last call for applications</div>
+        <div class="cal-item"><div class="cal-day">Sunday, June 22</div>IG Static Post: "150 applications. 70 spots. Thank you, Kenya. 💚" (ENGAGE)</div>
+      </div>
+    </div>
+
+    <hr class="divider">
+
+    <!-- RESOURCES -->
+    <div class="section">
+      <div class="section-label">12</div>
+      <div class="section-title">Resources & Templates</div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;">
+        <div>
+          <h3>Seller Onboarding Checklist</h3>
+          <ul class="checklist">
+            <li>Instagram handle verification</li>
+            <li>M-Pesa till/paybill confirmation</li>
+            <li>Sample photos of items</li>
+            <li>Shipping location</li>
+            <li>Product categories</li>
+            <li>Agree to seller guidelines</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Buyer Safety Checklist</h3>
+          <ul class="checklist">
+            <li>Check seller verification badge</li>
+            <li>Read seller reviews</li>
+            <li>Confirm item condition in photos</li>
+            <li>Screenshot all conversations</li>
+            <li>Use Dalila payment protection</li>
+            <li>Report any issues immediately</li>
+          </ul>
+        </div>
+      </div>
+      <h3 style="margin-top:20px;">Content Creation Kit (For Sellers)</h3>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:8px;">
+        <span style="background:var(--green-pale);color:var(--green);padding:5px 12px;border-radius:20px;font-size:11px;font-weight:600;">📷 Photography guide (PDF)</span>
+        <span style="background:var(--green-pale);color:var(--green);padding:5px 12px;border-radius:20px;font-size:11px;font-weight:600;">💡 Lighting tips (1-pager)</span>
+        <span style="background:var(--green-pale);color:var(--green);padding:5px 12px;border-radius:20px;font-size:11px;font-weight:600;">✍️ Caption templates (10 variations)</span>
+        <span style="background:var(--green-pale);color:var(--green);padding:5px 12px;border-radius:20px;font-size:11px;font-weight:600;"># Hashtag bank (Kenya-specific)</span>
+        <span style="background:var(--green-pale);color:var(--green);padding:5px 12px;border-radius:20px;font-size:11px;font-weight:600;">📊 Pricing calculator (Google Sheet)</span>
+      </div>
+    </div>
+
+    <hr class="divider">
+
+    <!-- FINAL -->
+    <div class="section">
+      <div class="section-label">Final</div>
+      <div class="section-title">Recommendations & Next Steps</div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:24px;">
+        <div class="trust-item"><h4>Start Small, Scale Smart</h4><p>Perfect the experience with 50 sellers first. Quality community over big numbers, always.</p></div>
+        <div class="trust-item"><h4>Listen More Than You Talk</h4><p>Strategy evolves based on community feedback. Monthly review sessions. Adapt quickly.</p></div>
+        <div class="trust-item"><h4>Build in Public</h4><p>Show the behind-the-scenes. Admit mistakes. Celebrate wins together. Kenyans respect honesty.</p></div>
+        <div class="trust-item"><h4>Protect the Culture</h4><p>The "kwa ground" vibe is the differentiator. Never go corporate. Stay community-first.</p></div>
+      </div>
+
+      <h3>Immediate Action Items</h3>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;">
+        <div>
+          <h4>Week 1</h4>
+          <ul class="checklist">
+            <li>Finalise Dalila Shop Instagram bio + highlights</li>
+            <li>Create content templates (Canva)</li>
+            <li>Set up content calendar (Google Sheets/Notion)</li>
+            <li>Identify 5 sellers for first interviews</li>
+            <li>Create waitlist form (Google Forms)</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Week 2</h4>
+          <ul class="checklist">
+            <li>Shoot first 3 pieces of content</li>
+            <li>Launch IG + TikTok accounts</li>
+            <li>Post first Problem Validation carousel</li>
+            <li>Activate Stories daily rhythm</li>
+            <li>Start community engagement (DMs, comments)</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Week 3</h4>
+          <ul class="checklist">
+            <li>Analyse first week's performance</li>
+            <li>Adjust content based on engagement</li>
+            <li>Launch waitlist publicly</li>
+            <li>Create seller onboarding docs</li>
+            <li>Build beta application form</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Week 4</h4>
+          <ul class="checklist">
+            <li>Announce beta program</li>
+            <li>Review applications</li>
+            <li>Select first 20 sellers + 50 buyers</li>
+            <li>Onboard beta group</li>
+            <li>Prepare for soft launch</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="callout" style="margin-top:28px;text-align:center;padding:20px 24px;">
+        <em style="font-size:12px;">This is a living document. Revisit monthly. Adapt based on community feedback. Trust the process.</em><br><br>
+        <strong style="font-size:13px;">Dalila Shop isn't just a marketplace — it's a movement. Let's build it together. 💚</strong>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="doc-footer">
+    <div>Prepared by <strong>Design by B</strong> · hello@designbyb.co.ke · designbyb.co.ke</div>
+    <div>Client: <strong>Lucy — Dalila Shop</strong> · Version 2.0 · 20th June 2026</div>
+  </div>
+
+</div>
+</body>
+</html>
